@@ -5,6 +5,10 @@ A responsive resort website developed as a front-end demonstration project.
 ## 🌐 Live Demo
 https://siddhesh2306.github.io/ayati-resort/
 
+## 🖥️ Homepage Preview
+
+![Ayati Resort Homepage](assets/images/homepage-preview.png)
+
 ## 📌 About the Project
 Ayati Resort & Spa is a front-end website project designed to showcase a modern and elegant resort website experience.
 
